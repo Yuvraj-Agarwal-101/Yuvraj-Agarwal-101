@@ -14,7 +14,7 @@ I'm **Yuvraj Agarwal**. I work across aerospace, robotics, autonomy, and softwar
 
 ## Selected projects
 
-### [PharmaX ↗](https://github.com/Yuvraj-Agarwal-101/PharmaX)
+### [PharmaX](https://github.com/Yuvraj-Agarwal-101/PharmaX)
 
 **Medicine supply intelligence · Evidence-backed decision support · Full-stack development**
 
@@ -28,7 +28,7 @@ The system combines medicine identity reconciliation, deterministic forecasting,
 
 ---
 
-### [Parametric CNC Generator ↗](https://github.com/Yuvraj-Agarwal-101/Parametric-CNC-Generator)
+### [Parametric CNC Generator](https://github.com/Yuvraj-Agarwal-101/Parametric-CNC-Generator)
 
 **Manufacturing automation · Computational geometry · G-code generation**
 
@@ -42,7 +42,7 @@ The repository includes milling and toolpath previews, operation templates, mach
 
 ---
 
-### [CubeSat Detumbling with Magnetorquers ↗](https://github.com/Yuvraj-Agarwal-101/CubeSat-Detumbling-with-Magnetorquers)
+### [CubeSat Detumbling with Magnetorquers](https://github.com/Yuvraj-Agarwal-101/CubeSat-Detumbling-with-Magnetorquers)
 
 **Dynamics · Control · Numerical methods**
 
