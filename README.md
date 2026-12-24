@@ -1,72 +1,36 @@
-![Yuvraj Agarwal — Aerospace, Robotics, Autonomy, Software Engineering](assets/profile-header.svg)
+# Yuvraj Agarwal
 
-<div align="center">
+I build and test control software for autonomous vehicles. I study aerospace engineering at the University of Illinois Urbana-Champaign with a minor in computer science. I graduate in May 2028.
 
-**Aerospace · Robotics · Autonomy · Software Engineering**
+At Drogo Aerospace, I worked on fixed-wing UAV formation control using C++, Python, ArduPilot SITL and JSBSim. At UIUC, I co-lead Project LUMYN.
 
-[Projects](#selected-projects) &nbsp; / &nbsp; [Technical stack](#technical-stack) &nbsp; / &nbsp; [All repositories](https://github.com/Yuvraj-Agarwal-101?tab=repositories)
+**Seeking Spring and Summer 2027 internships in robotics software, controls and simulation.**
 
-</div>
+[Portfolio](https://yuvraj-agarwal-101.github.io/) · [LinkedIn](https://www.linkedin.com/in/-yuvraj-agarwal-/)
 
----
+## Selected work
 
-I'm **Yuvraj Agarwal**. I work across aerospace, robotics, autonomy, and software engineering. My projects bring together intelligent systems, manufacturing automation, and computational modeling—connecting algorithms and software with practical engineering problems.
+### [Autonomous racing at Monza](https://github.com/Yuvraj-Agarwal-101/project-lumyn-ROAR)
 
-## Selected projects
+Sidhant Jha and I built a Python controller for UC Berkeley’s ROAR Simulation Racing Series. It blends Stanley and Pure Pursuit steering and plans speed around cornering, braking and acceleration limits.
 
-### [PharmaX](https://github.com/Yuvraj-Agarwal-101/PharmaX)
+[Driving demo](https://yuvraj-agarwal-101.github.io/project.html?p=roar) · [Speed planner](https://github.com/Yuvraj-Agarwal-101/project-lumyn-ROAR/blob/main/competition_code/fixed_path_speed.py) · [Steering logic](https://github.com/Yuvraj-Agarwal-101/project-lumyn-ROAR/blob/main/competition_code/hybrid_steering.py)
 
-**Medicine supply intelligence · Evidence-backed decision support · Full-stack development**
+### [CubeSat attitude dynamics](https://github.com/Yuvraj-Agarwal-101/CubeSat-Detumbling-with-Magnetorquers)
 
-Co-developed with **Sidhant S Jha** for the **Open Agent Hackathon 2026**. PharmaX connects manufacturer evidence with hospital inventory data to forecast medicine shortages and evaluate redistribution proposals. Its dashboard brings together geographic context, specialist findings, alternatives, and source-linked chat.
+I worked on spacecraft dynamics and model architecture for a team study of how magnetorquers slow a spinning satellite. The model tracks orientation with quaternions. Tests check torque direction, energy balance and angular momentum.
 
-The system combines medicine identity reconciliation, deterministic forecasting, and constraint-aware transfer evaluation with a Python backend and a React/TypeScript frontend. A recorded specialist workflow includes **12 roles and 11 accepted findings**. The local demo uses historical manufacturer notices and a synthetic hospital network; proposed transfers remain subject to human review.
+[Dynamics model](https://github.com/Yuvraj-Agarwal-101/CubeSat-Detumbling-with-Magnetorquers/blob/main/src/physics/dynamics.py) · [Verification tests](https://github.com/Yuvraj-Agarwal-101/CubeSat-Detumbling-with-Magnetorquers/blob/main/tests/test_dynamics.py)
 
-`Python` `React` `TypeScript` `SQLite` `Pydantic` `Three.js`
+### Multi-UAV coordination
 
-[Repository & demo](https://github.com/Yuvraj-Agarwal-101/PharmaX#readme) · [Architecture](https://github.com/Yuvraj-Agarwal-101/PharmaX/blob/main/docs/TECHNICAL_GUIDE.md#system-architecture)
+I co-authored an AIAA student conference paper comparing four control approaches across 80 Webots trials. Our hybrid controller recorded 0.428 obstacle incidents per minute versus 1.446 for artificial potential fields alone. Of 20 hybrid trials, 12 ended in full success, six in partial success and two in failure.
 
----
+### [Neptune underwater inspection](https://yuvraj-agarwal-101.github.io/project.html?p=neptune)
 
-### [Parametric CNC Generator](https://github.com/Yuvraj-Agarwal-101/Parametric-CNC-Generator)
+I worked on ROS 2 perception and simulated inspection environments in Stonefish. We evaluated how lighting and water clarity affect detection of pipes, valves and flanges.
 
-**Manufacturing automation · Computational geometry · G-code generation**
+## Other engineering projects
 
-A Python toolkit that turns spreadsheet-defined part features into CNC milling programs. The pipeline parses geometry, resolves relative placements, orders operations, checks machine compatibility, matches features to tools, and exports G-code in `.nc`, `.mpf`, and `.txt` formats.
-
-The repository includes milling and toolpath previews, operation templates, machine data, and editable source for the machine-selection and tool-matching modules. Its recorded comparison suite passed **167/167 cases**, including six complete G-code generation scenarios.
-
-`Python` `Excel parsing` `Computational geometry` `Toolpath generation` `G-code`
-
-[Repository & toolpath previews](https://github.com/Yuvraj-Agarwal-101/Parametric-CNC-Generator#readme) · [Machine-selection source](https://github.com/Yuvraj-Agarwal-101/Parametric-CNC-Generator/blob/main/Milling_recovered/source_recovered/Machine_logic.py)
-
----
-
-### [CubeSat Detumbling with Magnetorquers](https://github.com/Yuvraj-Agarwal-101/CubeSat-Detumbling-with-Magnetorquers)
-
-**Dynamics · Control · Numerical methods**
-
-A team-built model studying how magnetic control reduces a small satellite's spin. **My contribution was spacecraft dynamics and model architecture.** The project documents **311 passing automated tests** and a **16-case engineering study**, with saved histories and scripts to reproduce the report figures.
-
-`Python` `NumPy` `Matplotlib` `pytest`
-
-[Repository & reproduction guide](https://github.com/Yuvraj-Agarwal-101/CubeSat-Detumbling-with-Magnetorquers#readme)
-
----
-
-## Technical stack
-
-Technologies and methods used across the projects above:
-
-| Area | Tools & methods |
-| --- | --- |
-| Software & interfaces | Python · TypeScript · React · Vite |
-| Data & backend | SQLite · Pydantic · Local HTTP APIs · Evidence reconciliation |
-| Engineering & computation | NumPy · Matplotlib · Computational geometry · Numerical modeling |
-| Visualization & verification | Three.js · Toolpath previews · pytest · Recorded comparison suites |
-
-## Areas of interest
-
-**Aerospace & robotics** — aerial and robotic systems, dynamics, and engineering software.<br />
-**Autonomy & intelligent systems** — sensing, decision-making, and coordination.<br />
-**Software engineering** — data pipelines, interfaces, and tools that connect models to useful applications.
+- [Parametric CNC Generator](https://github.com/Yuvraj-Agarwal-101/Parametric-CNC-Generator) converts spreadsheet-defined geometry into milling programs.
+- [PharmaX](https://github.com/Yuvraj-Agarwal-101/PharmaX) combines inventory forecasts with a dashboard for reviewing redistribution proposals in a simulated hospital network.
