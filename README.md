@@ -1,3 +1,5 @@
+![Yuvraj Agarwal — Aerospace, Robotics, Autonomy, Software Engineering](assets/profile-header.svg)
+
 # Yuvraj Agarwal
 
 I build and test control software for autonomous vehicles. I study aerospace engineering at the University of Illinois Urbana-Champaign with a minor in computer science. I graduate in May 2028.
